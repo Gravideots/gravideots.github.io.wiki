@@ -4,20 +4,20 @@ Game Time Kit give you opportunity to create calendar in your game, create worki
 
 # References
 
-## [GameCalendar](GameCalendar)
-- [`Fields`](GameCalendar#fields)
-- [`Events`](GameCalendar#events)
-- [`Methods`](GameCalendar#methods)
+## [GameCalendar](GameCalendarKit.GameCalendar)
+- [`Fields`](GameCalendarKit.GameCalendar#fields)
+- [`Events`](GameCalendarKit.GameCalendar#events)
+- [`Methods`](GameCalendarKit.GameCalendar#methods)
 
-## [GameClock](GameClock)
-- [`Events`](GameClock#events)
-- [`Methods`](GameClock#methods)
+## [GameClock](GameCalendarKit.GameClock)
+- [`Events`](GameCalendarKit.GameClock#events)
+- [`Methods`](GameCalendarKit.GameClock#methods)
 
-## [Ticker](Ticker)
-- [`Events`](Ticker#events)
-- [`Methods`](Ticker#methods)
+## [Ticker](GameCalendarKit.Ticker)
+- [`Events`](GameCalendarKit.Ticker#events)
+- [`Methods`](GameCalendarKit.Ticker#methods)
 
-## [Events](Events)
-- [`Example`](Events#examples)
-- [`All Events`](Events#all-events)
-- [`Events Objects`](Events#events-objects)
+## [Events](GameCalendarKit.Events)
+- [`Example`](GameCalendarKit.Events#examples)
+- [`All Events`](GameCalendarKit.Events#all-events)
+- [`Events Objects`](GameCalendarKit.Events#events-objects)
