@@ -6,9 +6,7 @@ GameCalendar is the successor of MonoBehaviour and provides the necessary set of
 
 GameCalendar contains in main GameTime namespace, don't forget to include it to your header.
 
-### Fields
-
-
+### `Fields`
 
 * BaseEventsCollection -  Pregenerated events ScriptableObject, you can find generator in menu GameTime -> Event Object Creator.  
 ```csharp
@@ -32,16 +30,28 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
    [Range(.01f, 1f)]
    public float SecondsScale;
 ```
-### Events
+### `Events`
 
+* CalendarTimeChangedEvent - CalendarTimeChangedEvent is event method which will be launched every game seconds.
+```csharp
+   public event EventHandler<GameClockEventObject> CalendarTimeChangedEvent;
+```
 * CalendarDayEndEvent - CalendarDayEndEvent is event method which will be launched at the end of the working day.
+```csharp
+   public event EventHandler<GameClockEventObject> CalendarDayEndEvent;
+```
 * CalendarEventStarted - CalendarEventStarted is event method which will be launched when and if new event started.
-* CalendarEventEnded - CalendarEventStarted is event method which will be launched when any event ended.
+```csharp
+   public event EventHandler<GameCalendarEventObjectList> CalendarEventStarted;
+```
+* CalendarEventEnded - CalendarEventEnded is event method which will be launched when any event ended.
+```csharp
+   public event EventHandler<GameCalendarEventObjectList> CalendarEventEnded;
+```
 
-### Methods
+### `Methods`
 
-## `StartNewDay`
- - StartNewDay is a method for starting new day. First day also start here.
+* StartNewDay - StartNewDay is a method for starting new day.
 * RestartDay - RestartDay is a method for restart current day.
 * PauseDay - PauseDay is a method for pause calendar time. Stops only calendar, not the all game.
 * ContinueDay - ContinueDay is a method for continue calendar time if it was paused. Continue tick from paused moment.
