@@ -49,13 +49,13 @@ Event Object is a class successor of EventArgs, that contain some custom fields 
 
 some of Event Object have a partial keyword, that mean you can extend class and add you own realization.
 
-
-### GameCalendarEventObject
-
 ```csharp
    [Serializable]
    public partial class GameCalendarEventObject : EventArgs
 ```
+
+### GameCalendarEventObject
+
 Constructor method:
 
 ```csharp
