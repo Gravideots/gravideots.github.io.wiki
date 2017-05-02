@@ -8,11 +8,30 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
 
 ### Fields
 
-* BaseEventsCollection -  Pregenerated events ScriptableObject, you can find generator in menu GameTime -> Event Object Creator.  
-* StartYear, StartMonth, StartDay - Initial value. Here you can choose the year, month and date from which the time begins in the game.
-* StartWorkTime, EndWorkTime - Initial value. Here you can choose the StartWorkTime and EndWorkTime.
-* MinutesScale - This value provides the ability to set the number of seconds in one game minute. The minimum stable and guaranteed working value is one second for now.
 
+
+* BaseEventsCollection -  Pregenerated events ScriptableObject, you can find generator in menu GameTime -> Event Object Creator.  
+```csharp
+  public EventsCollection BaseEventsCollection;
+```
+* StartYear, StartMonth, StartDay - Initial value. Here you can choose the year, month and date from which the time begins in the game.
+```csharp
+  public int StartYear;
+  public int StartMonth;
+  public int StartDay;
+```
+* StartWorkTime, EndWorkTime - Initial value. Here you can choose the StartWorkTime and EndWorkTime.
+```csharp
+   [Range(0, 23)]
+   public int StartWorkTime;
+   [Range(0, 23)]
+   public int EndWorkTime;
+```
+* MinutesScale - This value provides the ability to set the number of seconds in one game minute. The minimum stable and guaranteed working value is one second for now.
+```csharp
+   [Range(.01f, 1f)]
+   public float SecondsScale;
+```
 ### Events
 
 * CalendarDayEndEvent - CalendarDayEndEvent is event method which will be launched at the end of the working day.
