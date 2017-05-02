@@ -57,7 +57,10 @@ after invoke CalendarDayEndEvent, print() inside DayOver method will execute.
 ```
 
 ### Ticker
-* TickEvent - this event will invoke all contained method when the InvokeRepeating Unity method will invoke and transmit new TickEventObject.
+* TickEvent is a event method which will be launched when tick counted from private method OnTimedEvent().
+```csharp
+  public event EventHandler<TickEventObject> TickEvent;
+```
 
 ## `Events Objects`
 
