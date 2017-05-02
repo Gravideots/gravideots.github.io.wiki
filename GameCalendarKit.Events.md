@@ -28,9 +28,22 @@ after invoke CalendarDayEndEvent, print() inside DayOver method will execute.
 
 ## `All Events`
 ### GameCalendar
-* CalendarDayEndEvent - this event will invoke all contained method after the working day is over. Transmit new GameClockEventObject.
-* CalendarEventStarted - this event will invoke all contained method if GameCalendar will find some event on current time and date. Transmit new GameCalendarEventObjectList.
-* CalendarEventEnded - same as previous but will invoke on end events date.
+* CalendarTimeChangedEvent is event method which will be launched every game seconds.
+```csharp
+   public event EventHandler<GameClockEventObject> CalendarTimeChangedEvent;
+```
+* CalendarDayEndEvent is event method which will be launched at the end of the working day.
+```csharp
+   public event EventHandler<GameClockEventObject> CalendarDayEndEvent;
+```
+* CalendarEventStarted is event method which will be launched when and if new event started.
+```csharp
+   public event EventHandler<GameCalendarEventObjectList> CalendarEventStarted;
+```
+* CalendarEventEnded is event method which will be launched when any event ended.
+```csharp
+   public event EventHandler<GameCalendarEventObjectList> CalendarEventEnded;
+```
 
 ### GameClock
 * MinuteEndEvent - this event will invoke all contained method when the game minute is over and transmit new GameClockEventObject.
