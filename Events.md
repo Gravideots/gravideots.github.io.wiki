@@ -52,6 +52,10 @@ some of Event Object have a partial keyword, that mean you can extend class and 
 
 ### GameCalendarEventObject
 
+```csharp
+   [Serializable]
+   public partial class GameCalendarEventObject : EventArgs
+```
 Constructor method:
 
 ```csharp
