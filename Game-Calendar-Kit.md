@@ -5,7 +5,9 @@ Game Time Kit give you opportunity to create calendar in your game, create worki
 # References
 
 ## [GameCalendar](GameCalendar)
-- [`StartNewDay`](GameCalendar#startnewday)
+- [`Fields`](GameCalendar#Fields)
+- [`Events`](GameCalendar#Events)
+- [`Methods`](GameCalendar#Methods)
 
 ## [GameClock](GameClock)
 
