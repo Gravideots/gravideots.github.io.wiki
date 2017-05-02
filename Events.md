@@ -1,6 +1,6 @@
 GameTimeKit contain six events in three class and four type of Event Object. You can use them by add your method to event like on example below:
 
-### `Example`
+## `Example`
 Initialize GameCalendar in Calendar variable:
 
 ```csharp
@@ -26,7 +26,7 @@ void Start()
 
 after invoke CalendarDayEndEvent, print() inside DayOver method will execute.
 
-## `Events type`
+## `All Events`
 ### GameCalendar
 * CalendarDayEndEvent - this event will invoke all contained method after the working day is over. Transmit new GameClockEventObject.
 * CalendarEventStarted - this event will invoke all contained method if GameCalendar will find some event on current time and date. Transmit new GameCalendarEventObjectList.
