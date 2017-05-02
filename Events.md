@@ -70,29 +70,9 @@ public GameCalendarEventObject(DateTime dateStart, DateTime dateEnd, string titl
 Base property which care information about current event, such as:
 
 ```csharp
-public DateTime DateStart
-{
-    get
-    {
-        return DateTime.Parse(_dateStart); ;
-    }
-}
-
-public DateTime DateEnd
-{
-    get
-    {
-        return DateTime.Parse(_dateEnd); ;
-    }
-}
-
-public string Title
-{
-    get
-    {
-        return _title;
-    }
-}
+public DateTime DateStart;
+public DateTime DateEnd;
+public string Title;
 ```
 
 #### Partial example
@@ -128,7 +108,7 @@ this example add new serialized field and property Text to base class GameCalend
 
 Constructor method:
 
-```
+```csharp
 public GameClockEventObject(bool status, int hour, int minute)
 {
     _status = status;
@@ -139,30 +119,12 @@ public GameClockEventObject(bool status, int hour, int minute)
 
 Base property which care information about current time and status, such as:
 
-```
-public bool Status
-{
-    get
-    {
-        return _status;
-    }
-}
+```csharp
+public bool Status;
 
-public int Hour
-{
-    get
-    {
-        return _hour;
-    }
-}
+public int Hour;
 
-public int Minute
-{
-    get
-    {
-        return _minute;
-    }
-}
+public int Minute;
 ```
 
 ### TickEventObject
@@ -170,7 +132,7 @@ public int Minute
 
 Constructor method:
 
-```
+```csharp
 public TickEventObject(bool status, int curentTickIteration, int curentIntervalIteration)
 {
     _status = status;
@@ -182,31 +144,9 @@ public TickEventObject(bool status, int curentTickIteration, int curentIntervalI
 and contain base property which care information about current tick, such as:
 
 * Status - when ticks iteration is over this value will be false, otherwise it's true.
-* CurentIteration - current iteration of ticker,
 * CurentTick
 
-```
-public bool Status
-{
-    get
-    {
-        return _status;
-    }
-}
-
-public int CurentIteration
-{
-    get
-    {
-        return _curentIteration;
-    }
-}
-
-public int CurentTick
-{
-    get
-    {
-        return _curentTick;
-    }
-}
+```csharp
+public bool Status;
+public int CurentTick;
 ```
