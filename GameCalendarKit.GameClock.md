@@ -8,7 +8,7 @@ GameClock contains in GameTime.Clock namespace, don't forget to include it to yo
 
 ### `Events`
 
-* MinuteEndEvent is a event method which will be launched when game minute ending.
+* TimeChangedEvent is a event method which will be launched when game time changed.
 ```csharp
   public event EventHandler<GameClockEventObject> TimeChangedEvent;
 ```
