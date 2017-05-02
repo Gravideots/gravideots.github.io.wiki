@@ -51,12 +51,39 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
 
 ### `Methods`
 
-* StartNewDay - StartNewDay is a method for starting new day.
-* RestartDay - RestartDay is a method for restart current day.
-* PauseDay - PauseDay is a method for pause calendar time. Stops only calendar, not the all game.
-* ContinueDay - ContinueDay is a method for continue calendar time if it was paused. Continue tick from paused moment.
-* GetCurrentDate - GetCurrentDate return current game date.
-* CreateEvent([GameCalendarEventObject](./Events.md) newEvent) - CreateEvent put new GameCalendarEventObject object to calendar events collection.
-* GetAllEventsByDate(DateTime date) - GetAllEventsByDate return all GameCalendarEventObject that matches requested date.
-* GetAllEvents - GetAllEvents return all GameCalendarEventObject.
-* ChangeTimeScale(float timeScale) - ChangeTimeScale change global timeScale to transmitted value.
+* StartNewDay is a method for starting new day.
+```csharp
+   public void StartNewDay()
+```
+* RestartDay is a method for restart current day.
+```csharp
+   public void RestartDay()
+```
+* PauseDay is a method for pause calendar time. Stops only calendar, not the all game.
+```csharp
+   public void PauseDay()
+```
+* ContinueDay is a method for continue calendar time if it was paused. Continue tick from paused moment.
+```csharp
+   public void ContinueDay()
+```
+* GetCurrentDate return current game date.
+```csharp
+   public DateTime GetCurrentDate()
+```
+* CreateEvent put new GameCalendarEventObject object to calendar events collection.
+```csharp
+   public void CreateEvent(GameCalendarEventObject newEvent)
+```
+* GetAllEventsByDate return all GameCalendarEventObject that matches requested date.
+```csharp
+   public GameCalendarEventObjectList GetAllEventsByDate(DateTime date)
+```
+* GetAllEvents return all GameCalendarEventObject.
+```csharp
+   public GameCalendarEventObjectList GetAllEvents()
+```
+* ChangeTimeScale change global timeScale to transmitted value.
+```csharp
+   public void ChangeTimeScale(float timeScale)
+```
