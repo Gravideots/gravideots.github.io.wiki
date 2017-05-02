@@ -16,12 +16,12 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
   public int StartMonth;
   public int StartDay;
 ```
-* StartWorkTime, EndWorkTime - Initial value. Here you can choose the StartWorkTime and EndWorkTime.
+* ActiveHoursStart, ActiveHoursEnd - Initial value. Here you can choose the start and end value for active calendar work.
 ```csharp
    [Range(0, 23)]
-   public int StartWorkTime;
+   public int ActiveHoursStart;
    [Range(0, 23)]
-   public int EndWorkTime;
+   public int ActiveHoursEnd ;
 ```
 * MinutesScale - This value provides the ability to set the number of seconds in one game minute. The minimum stable and guaranteed working value is one second for now.
 ```csharp
