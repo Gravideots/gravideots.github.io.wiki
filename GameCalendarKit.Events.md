@@ -46,8 +46,15 @@ after invoke CalendarDayEndEvent, print() inside DayOver method will execute.
 ```
 
 ### GameClock
-* MinuteEndEvent - this event will invoke all contained method when the game minute is over and transmit new GameClockEventObject.
-* DayEndEvent - this event will invoke all contained method when the working day is over and transmit new GameClockEventObject.
+
+* MinuteEndEvent is a event method which will be launched when game minute ending.
+```csharp
+  public event EventHandler<GameClockEventObject> TimeChangedEvent;
+```
+* DayEndEvent is a event method which will be launched when game day ending.
+```csharp
+  public event EventHandler<GameClockEventObject> DayEndEvent;
+```
 
 ### Ticker
 * TickEvent - this event will invoke all contained method when the InvokeRepeating Unity method will invoke and transmit new TickEventObject.
