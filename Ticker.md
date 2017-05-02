@@ -1,4 +1,4 @@
-Ticker is the successor of MonoBehaviour and provides the necessary set of methods and events for make timer counting from A to B value.
+Ticker is the successor of MonoBehaviour and provides the necessary set of methods and events for make timer counting.
 
 Can be used wthout GameCalendar and GameClock.
 
