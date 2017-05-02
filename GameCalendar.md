@@ -21,7 +21,7 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
 
 ### Methods
 
-* StartNewDay - StartNewDay is a method for starting new day. First day also start here.
+## `StartNewDay` - StartNewDay is a method for starting new day. First day also start here.
 * RestartDay - RestartDay is a method for restart current day.
 * PauseDay - PauseDay is a method for pause calendar time. Stops only calendar, not the all game.
 * ContinueDay - ContinueDay is a method for continue calendar time if it was paused. Continue tick from paused moment.
