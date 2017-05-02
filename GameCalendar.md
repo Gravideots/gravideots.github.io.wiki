@@ -32,19 +32,19 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
 ```
 ### `Events`
 
-* CalendarTimeChangedEvent - CalendarTimeChangedEvent is event method which will be launched every game seconds.
+* CalendarTimeChangedEvent is event method which will be launched every game seconds.
 ```csharp
    public event EventHandler<GameClockEventObject> CalendarTimeChangedEvent;
 ```
-* CalendarDayEndEvent - CalendarDayEndEvent is event method which will be launched at the end of the working day.
+* CalendarDayEndEvent is event method which will be launched at the end of the working day.
 ```csharp
    public event EventHandler<GameClockEventObject> CalendarDayEndEvent;
 ```
-* CalendarEventStarted - CalendarEventStarted is event method which will be launched when and if new event started.
+* CalendarEventStarted is event method which will be launched when and if new event started.
 ```csharp
    public event EventHandler<GameCalendarEventObjectList> CalendarEventStarted;
 ```
-* CalendarEventEnded - CalendarEventEnded is event method which will be launched when any event ended.
+* CalendarEventEnded is event method which will be launched when any event ended.
 ```csharp
    public event EventHandler<GameCalendarEventObjectList> CalendarEventEnded;
 ```
