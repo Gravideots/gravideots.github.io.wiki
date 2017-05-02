@@ -1,5 +1,3 @@
-## GameCalendar
-
 GameCalendar is the successor of MonoBehaviour and provides the necessary set of methods and events for creating game calendar and work with events collections.
 
 ### Namespace
