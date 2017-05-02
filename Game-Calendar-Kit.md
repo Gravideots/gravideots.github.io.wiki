@@ -14,5 +14,7 @@ Game Time Kit give you opportunity to create calendar in your game, create worki
 - [`Methods`](GameClock#methods)
 
 ## [Ticker](Ticker)
+- [`Events`](Ticker#events)
+- [`Methods`](Ticker#methods)
 
 ## [Events](Events)
