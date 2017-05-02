@@ -1,5 +1,3 @@
-## GameClock
-
 GameClock is the successor of MonoBehaviour and provides the necessary set of methods and events for creating game time.
 
 Can be used without GameCalendar to check time from start to end values.
